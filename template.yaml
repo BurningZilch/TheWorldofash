@@ -1,0 +1,38 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  TheWorldofash Weather Microservice
+
+Globals:
+  Function:
+    Timeout: 10
+    MemorySize: 128
+
+Resources:
+  WeatherFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: ./dist-lambda
+      Handler: index.handler
+      Runtime: nodejs20.x
+      Architectures:
+        - x86_64
+      Description: Normalized Weather API returning historical simulation
+      # Grant permission to read from ANY bucket (you should restrict this in production)
+      Policies:
+        - S3ReadPolicy:
+            BucketName: '*'
+      Events:
+        Api:
+          Type: HttpApi
+          Properties:
+            Path: /weather
+            Method: GET
+
+Outputs:
+  WeatherApi:
+    Description: "API Gateway endpoint URL for Prod stage for Weather function"
+    Value: !Sub "https://${ServerlessHttpApi}.execute-api.${AWS::Region}.amazonaws.com/weather"
+  WeatherFunction:
+    Description: "Weather Lambda Function ARN"
+    Value: !GetAtt WeatherFunction.Arn
