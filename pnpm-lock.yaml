@@ -47,6 +47,9 @@ importers:
       d3-geo:
         specifier: ^3.1.1
         version: 3.1.1
+      html-escaper:
+        specifier: 3.0.3
+        version: 3.0.3
       maplibre-gl:
         specifier: ^5.7.3
         version: 5.8.0
