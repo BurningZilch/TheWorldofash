@@ -26,3 +26,5 @@ zarr/
 
 # AWS Amplify hosting artifacts
 .amplify-hosting/
+# Amplify Gen3 build output
+.amplify/

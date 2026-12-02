@@ -8,13 +8,13 @@ import sentry from '@sentry/astro';
 import spotlightjs from '@spotlightjs/astro';
 import svelte from "@astrojs/svelte";
 
-import awsAmplify from 'astro-aws-amplify';
+import amplifyAdapter from '@aws-amplifygen3/adapter-astro';
 
 // https://astro.build/config
 export default defineConfig({
     site: 'https://example.com',
     output: 'server',
-    adapter: awsAmplify(),
+    adapter: amplifyAdapter(),
     image: {
         service: passthroughImageService()
     },

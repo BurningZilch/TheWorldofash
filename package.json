@@ -17,7 +17,7 @@
     "@spotlightjs/astro": "^3.2.6",
     "@storyblok/astro": "^7.3.1",
     "astro": "^5.13.10",
-    "astro-aws-amplify": "^0.2.4",
+    "@aws-amplifygen3/adapter-astro": "^1.0.1",
     "aws-amplify": "^6.15.6",
     "codex": "^0.2.3",
     "d3": "^7.9.0",

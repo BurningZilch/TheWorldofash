@@ -1,0 +1,12 @@
+{
+  "name": "theworldofash",
+  "env": {
+    "preview": {},
+    "production": {}
+  },
+  "deploy": {
+    "install": "corepack enable && corepack prepare pnpm@10.18.0 --activate && pnpm install --no-frozen-lockfile",
+    "build": "pnpm run build",
+    "output_directory": ".amplify"
+  }
+}
