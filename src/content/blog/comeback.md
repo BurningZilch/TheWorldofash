@@ -9,7 +9,10 @@ tags:
   - svelte
   - webdev
 draft: false
-heroImage: "/assets/world-of-ash-hero.jpg"
+heroImage: "../../assets/wearesoback.jpeg"
+thumbnailimg: "../../assets/wearesoback.jpeg"
+shareimg: "../../assets/wearesoback.jpeg"
+author: Ash
 ---
 
 For a long time, this page has been mostly quiet.
